@@ -12,3 +12,4 @@
 - [ ] 吃必胜客咸蛋黄花伦披萨
 - [ ] 打卡魔都版「小宏村」（正大广场）[链接](https://www.xiaohongshu.com/discovery/item/607511b400000000010240c0?xhsshare=WeixinSession&appuid=59ae831d6a6a6930cc9a6c08&apptime=1620617653)
 - [ ] 打卡日式风情美食街（商城路）[链接](https://www.xiaohongshu.com/discovery/item/5f072688000000000101df85?xhsshare=WeixinSession&appuid=59ae831d6a6a6930cc9a6c08&apptime=1620617710)
+- [ ] 做花甲吃
